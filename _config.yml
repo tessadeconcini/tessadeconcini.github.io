@@ -23,7 +23,7 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "ECO-N_headshot_2026.jpg"
+  avatar           : "headshot_2026.png"
   name             : "Theresa (Tessa) DeConcini"
   pronouns         : "she/her"  
   bio              : "Doctoral Researcher & PhD Candidate"
