@@ -1,4 +1,4 @@
----
+<!-- ---
 title: "Modeling procedural justice in public engagements with pipeline infrastructure: a couples infrastructure systems approach to examining participatory environmental governance"
 collection: publications
 category: working
