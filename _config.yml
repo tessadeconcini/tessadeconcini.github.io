@@ -23,14 +23,14 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "theresa_deconcini_headshot.png"
+  avatar           : "ECO-N_headshot_2026.png"
   name             : "Theresa (Tessa) DeConcini"
   pronouns         : "she/her"  
   bio              : "Doctoral Researcher & PhD Candidate"
   location         : "Leipzig, Germany"
   employer         : "ECO-N & IEW, Leipzig University"
   uri              : # URL
-  email            : "deconcini@wifa.uni-leipzig.de" 
+  email            : "deconcini@wifa.uni-leipzig.de", "tessadeconcini@gmail.com"
 
   # Academic websites
   academia         : # URL
